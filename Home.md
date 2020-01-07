@@ -8,6 +8,10 @@ Material relacionado:
 https://molecularautism.biomedcentral.com/articles/10.1186/2040-2392-2-15
 https://fenix.tecnico.ulisboa.pt/downloadFile/395137855213/dissertacao.pdf
 http://bdigital.ufp.pt/bitstream/10284/4467/1/Tese_Ana_Sofia_Correia.pdf
+https://molecularautism.biomedcentral.com/articles/10.1186/2040-2392-2-15
+
+Laboratório:
+http://feelab.ufp.edu.pt/feelab-science
 
 Realizei testes seguindo os tutoriais abaixo (para programar em java):
 
