@@ -14,6 +14,9 @@ https://www.reab.me/caracteristicas-faciais-podem-ser-sinais-da-desordem/
 http://www.niee.ufrgs.br/eventos/RIBIE/2004/comunicacao/com600-609.pdf
 http://repositorio.ipcb.pt/handle/10400.11/2701
 https://repositorio.ucs.br/handle/11338/1265
+http://ieeexplore.ieee.org/document/7467753/?reload=true
+https://www.ijccr.com/November2011/10.pdf
+https://link.springer.com/chapter/10.1007/978-3-540-30133-2_78
 
 Reconhecimento automático de expressões faciais gramaticais na língua brasileira de sinais:
 
