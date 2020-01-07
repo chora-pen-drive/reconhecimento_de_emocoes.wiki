@@ -15,6 +15,11 @@ http://www.niee.ufrgs.br/eventos/RIBIE/2004/comunicacao/com600-609.pdf
 http://repositorio.ipcb.pt/handle/10400.11/2701
 https://repositorio.ucs.br/handle/11338/1265
 
+Reconhecimento automático de expressões faciais gramaticais na língua brasileira de sinais:
+
+[http://www.teses.usp.br/teses/disponiveis/100/100131/tde-10072015-100311/pt-br.php]
+[http://www.teses.usp.br/teses/disponiveis/100/100131/tde-10072015-100311/publico/versao_final_revisada_depositada.pdf]
+
 Laboratório:
 http://feelab.ufp.edu.pt/feelab-science
 
