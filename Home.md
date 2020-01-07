@@ -10,6 +10,11 @@ https://fenix.tecnico.ulisboa.pt/downloadFile/395137855213/dissertacao.pdf
 http://bdigital.ufp.pt/bitstream/10284/4467/1/Tese_Ana_Sofia_Correia.pdf
 https://molecularautism.biomedcentral.com/articles/10.1186/2040-2392-2-15
 
+https://www.reab.me/caracteristicas-faciais-podem-ser-sinais-da-desordem/
+http://www.niee.ufrgs.br/eventos/RIBIE/2004/comunicacao/com600-609.pdf
+http://repositorio.ipcb.pt/handle/10400.11/2701
+https://repositorio.ucs.br/handle/11338/1265
+
 Laboratório:
 http://feelab.ufp.edu.pt/feelab-science
 
