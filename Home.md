@@ -3,6 +3,12 @@ Fonte de pesquisa e material relacionado:
 Encontrar artigos de IA relacionados:
 https://api.iris.ai/shared/a9977aff-1b20-4e74-8ea0-1a2eb3bc5c36?ref=irisai
 
+Material relacionado:
+
+https://molecularautism.biomedcentral.com/articles/10.1186/2040-2392-2-15
+https://fenix.tecnico.ulisboa.pt/downloadFile/395137855213/dissertacao.pdf
+http://bdigital.ufp.pt/bitstream/10284/4467/1/Tese_Ana_Sofia_Correia.pdf
+
 Realizei testes seguindo os tutoriais abaixo (para programar em java):
 
 Tutorial Open CV (java, eclipse(galileo):
@@ -27,4 +33,6 @@ Now the only two things that you will need are: the opencv-3xx.jar file located 
 
 Usar a lib de 32 bits:
 \opencv\build\java\x86 (for 32-bit systems)
+
+
 
