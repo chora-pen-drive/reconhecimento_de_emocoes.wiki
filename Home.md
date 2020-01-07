@@ -2,3 +2,29 @@ Fonte de pesquisa e material relacionado:
 
 Encontrar artigos de IA relacionados:
 https://api.iris.ai/shared/a9977aff-1b20-4e74-8ea0-1a2eb3bc5c36?ref=irisai
+
+Realizei testes seguindo os tutoriais abaixo (para programar em java):
+
+Tutorial Open CV (java, eclipse(galileo):
+http://opencv-java-tutorials.readthedocs.io/en/latest/01-installing-opencv-for-java.html
+
+Instalção do Open CV (Baixe para windows):
+
+https://opencv.org/releases.html
+
+--------------------------------------------------------------------
+Primeiro teste e testes com captura de imagem:
+
+http://opencv-java-tutorials.readthedocs.io/en/latest/02-first-java-application-with-opencv.html
+
+OBS:
+Install OpenCV 3.x under Windows
+First of all you should download the OpenCV library (version 3.x) from here.
+
+Then, extract the downloaded OpenCV file in a location of your choice. Once you get the folder opencv put in wherever you prefer.
+
+Now the only two things that you will need are: the opencv-3xx.jar file located at \opencv\build\java and the opencv_java3xx.dll library located at \opencv\build\java\x64 (for 64-bit systems) or \opencv\build\java\x86 (for 32-bit systems). The 3xx suffix of each file is a shortcut for the current OpenCV version, e.g., it will be 300 for OpenCV 3.0 and 330 for OpenCV 3.3.
+
+Usar a lib de 32 bits:
+\opencv\build\java\x86 (for 32-bit systems)
+
