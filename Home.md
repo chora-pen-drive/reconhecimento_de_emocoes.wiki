@@ -35,4 +35,14 @@ Usar a lib de 32 bits:
 \opencv\build\java\x86 (for 32-bit systems)
 
 
+Material para desenvolvimento:
 
+API para usar com o java com python:
+
+https://www.py4j.org/advanced_topics.html#using-py4j-with-eclipse
+
+Na seção 3.5.1. Using the traditional JavaGateway/GatewayServer tem um exemplo da integração de java com python.
+
+API para reconhecimento facial do python:
+https://pypi.python.org/pypi/face_recognition
+(Recomendável instalar a última versão do Linux e python 3)
