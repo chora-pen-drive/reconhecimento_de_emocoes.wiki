@@ -18,6 +18,13 @@ http://ieeexplore.ieee.org/document/7467753/?reload=true
 https://www.ijccr.com/November2011/10.pdf
 https://link.springer.com/chapter/10.1007/978-3-540-30133-2_78
 
+Artigo:
+A Multidimensional Approach to the Study of Emotion Recognition in Autism Spectrum Disorders
+
+Mechanisms of facial emotion recognition in autism spectrum disorders: Insights from eye tracking and electroencephalography
+
+Classification of Autism Spectrum Disorder Using Random Support Vector Machine Cluster
+
 Reconhecimento automático de expressões faciais gramaticais na língua brasileira de sinais:
 
 [http://www.teses.usp.br/teses/disponiveis/100/100131/tde-10072015-100311/pt-br.php]
