@@ -25,6 +25,8 @@ Mechanisms of facial emotion recognition in autism spectrum disorders: Insights 
 
 Classification of Autism Spectrum Disorder Using Random Support Vector Machine Cluster
 
+The relation between face-emotion recognition and social function in adolescents with autism spectrum disorders: A case control study
+
 Reconhecimento automático de expressões faciais gramaticais na língua brasileira de sinais:
 
 [http://www.teses.usp.br/teses/disponiveis/100/100131/tde-10072015-100311/pt-br.php]
